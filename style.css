@@ -1,0 +1,164 @@
+/* ----------------- General Styles ----------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #b0b0b18e; /* light background for all pages */
+}
+
+h1, h5 {
+    font-weight: 600;
+}
+
+p {
+    font-size: 0.95rem;
+    color: #000000d5;
+}
+
+/* ----------------- Navbar ----------------- */
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.search-input {
+    width: 50px;
+    padding: 2px 6px;
+    font-size: 12px;
+}
+  
+/*----------------- Carousel ---------------- */
+
+.carousel img{
+height: 450px;
+object-fit: cover;
+}
+.nav-link {
+    font-size: 1rem;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    color: #ffffffb4 !important; /* Bootstrap primary color */
+}
+
+/* ----------------- Hero Section ----------------- */
+section.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+section.text-center h1 {
+    margin-bottom: 10px;
+    color: #121213da; /* dark grey */
+}
+
+section.text-center p {
+    font-size: 1.1rem;
+    color: #6c757d; /* medium grey */
+}
+
+/* ----------------- Cards ----------------- */
+.card {
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    color: #343a40;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+/* ----------------- Footer ----------------- */
+footer {
+    background-color: #1f2937; /* dark background example */
+    color: white;
+}
+
+footer h5 {
+    color: white;   /* Location / Opening Hours heading */
+    font-weight: bold;
+}
+
+footer p,
+footer span {
+    color: white;   /* neeche wala text */
+    font-size: 14px;
+}
+
+/* ----------------- Contact Form ----------------- */
+form .form-control {
+    border-radius: 5px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+}
+
+form .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13,110,253,.25);
+}
+
+form button {
+    border-radius: 5px;
+    padding: 10px 0;
+    font-weight: 500;
+}
+.contact {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  min-height:calc(100vh - 150px);
+  text-align:center;
+  padding:20px;
+}
+
+.contact-container table {
+  width:100%;
+  max-width:500px;
+  border-collapse:collapse;
+}
+
+.contact-container input,
+.contact-container textarea,
+.contact-container button {
+  width:100%;
+  padding:8px;
+  margin:2px 0;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+.contact-container button {
+  background:black;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+}
+
+
+

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Hub - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Fashion Hub</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="men.html">Men</a></li>
+            <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+            <li class="nav-item"><a class="nav-link" href="kids.html">Kids</a></li>
+             <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <form class="d-flex">
+         <input class="form-control me-2" placeholder="Search">
+           <button class="btn btn-outline-light">Search</button>
+      </form>
+    </nav>
+    
+<div class="container mt-5">
+  <div id="fashioncarousel" class="carousel slide" data-bs-ride="carousel">
+    <!-- Indicators/dots -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="imagecarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="imagecarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="imagecarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="imagecarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    </div>
+
+    <!-- Carousel items -->
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="c:\Users\HP\Downloads\men watches.jpg" class="d-block w-100" alt="image 1">
+      </div>
+      <div class="carousel-item">
+        <img src="c:\Users\HP\Downloads\kid sneakers.jpg" class="d-block w-100" alt="image 2">
+      </div>
+      <div class="carousel-item">
+        <img src="c:\Users\HP\Downloads\kids dress.jpg" class="d-block w-100" alt="image 3">
+      </div>
+      <div class="carousel-item">
+        <img src="c:\Users\HP\Downloads\men shirt.jpg" class="d-block w-100" alt="image 4">
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="fashionhub" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#fashionhub" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+    <!-- Hero Section -->
+    <section class="text-center py-5 bg-light">
+      <div class="container">
+        <h1 class="display-4">Welcome to Fashion Hub</h1>
+        <p>Fashion Hub is your one-stop destination for modern and stylish clothing.
+           We offer trendy fashion for men, women, and kids at affordable prices.
+           Our collection is designed to keep you comfortable and confident every day.
+           Shop the latest styles and upgrade your wardrobe with Fashion Hub.</p>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="c:\Users\HP\Downloads\jackets.jpg" class="card-img-top" alt="Product 1">
+              <div class="card-body">
+                <h5 class="card-title">Stylish Jacket</h5>
+                <p class="card-text">Perfect for winter outings with a sleek design.</p>
+                <p class="price">Rs. 7500</p>
+                <a href="#" class="btn btn-primary">Shop Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="c:\Users\HP\Downloads\shirts.jpg" class="card-img-top" alt="Product 2">
+              <div class="card-body">
+                <h5 class="card-title">Casual Shirt</h5>
+                <p class="card-text">Comfortable and trendy for everyday wear.</p>
+                <p class="price">Rs. 2000</p>
+                <a href="#" class="btn btn-primary">Shop Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="c:\Users\HP\Downloads\dress.jpg" class="card-img-top" alt="Product 3">
+              <div class="card-body">
+                <h5 class="card-title">Elegant Dress</h5>
+                <p class="card-text">Perfect evening wear for women with style.</p>
+                <p class="price">Rs. 6500</p>
+                <a href="#" class="btn btn-primary">Shop Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="c:\Users\HP\Downloads\hoodies.jpg" class="card-img-top" alt="Product 4">
+              <div class="card-body">
+                <h5 class="card-title">Kids Hoodie</h5>
+                <p class="card-text">Soft and cozy hoodie for kids of all ages.</p>
+                <p class="price">Rs. 4000</p>
+                <a href="#" class="btn btn-primary">Shop Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="c:\Users\HP\Downloads\sneakers.jpg" class="card-img-top" alt="Product 5">
+              <div class="card-body">
+                <h5 class="card-title">Trendy Sneakers</h5>
+                <p class="card-text">Comfortable sneakers for daily use and sports.</p>
+                <p class="price">Rs. 6500</p>
+                <a href="#" class="btn btn-primary">Shop Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="c:\Users\HP\Downloads\fashions.jpg" class="card-img-top" alt="Product 6">
+              <div class="card-body">
+                <h5 class="card-title">Fashion Accessories</h5>
+                <p class="card-text">Upgrade your look with trendy accessories.</p>
+                <p class="price">Rs. 10000</p>
+                <a href="#" class="btn btn-primary">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+<!-- FOOTER -->
+<footer class="bg-dark text-light mt-5 p-4">
+<div class="container">
+<div class="row">
+
+<div class="col-md-4">
+<h5> 📍Location</h5>
+<p>Rawalpindi, Pakistan</p>
+</div>
+
+<div class="col-md-4">
+<h5>Opening Hours</h5>
+<p>Mon – Sat: 10am – 9pm</p>
+</div>
+
+<div class="col-md-4">
+<h5>Contact</h5>
+<p>Email:✉ fashionhub@gmail.com</p>
+<p>Phone:📞 0300-1234567</p>
+</div>
+
+</div>
+</div>
+<p class="text-center copyright mb-0">
+  © 2025 Fashion Hub
+</p>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
